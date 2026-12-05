@@ -1,314 +1,292 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Abdominal Trauma: PBL Assessment</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Valve Disease, ARF &amp; RHD Quiz</title>
 <style>
-:root{--ink:#16202c;--muted:#5b6878;--line:#dfe4ea;--bg:#f5f3ee;--navy:#173a5e;--red:#b42318;--redbg:#fdecea;--amber:#a15c07;--amberbg:#fef4e2;--green:#1f7a4d;--greenbg:#e8f5ee}
-*{box-sizing:border-box}
-body{margin:0;font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.5;font-size:16px}
-.wrap{max-width:760px;margin:0 auto;padding:16px 16px 90px}
-.bar{display:flex;justify-content:space-between;align-items:center;font-size:14px;color:var(--muted);margin-bottom:8px}
-.prog{height:5px;background:var(--line);border-radius:9px;overflow:hidden;margin-bottom:16px}
-.prog i{display:block;height:100%;background:var(--navy);transition:width .3s}
-.card{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
-.head{background:var(--navy);color:#fff;padding:16px 18px}
-.head small{opacity:.75;letter-spacing:.12em;text-transform:uppercase;font-size:11.5px}
-.head h1{font-family:Georgia,serif;font-weight:normal;font-size:24px;margin:4px 0 2px}
-.head div{opacity:.85;font-size:14px}
-.body{padding:14px 18px 18px}
-h3{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:16px 0 6px}
-p{margin:6px 0}
-ul{margin:4px 0;padding-left:20px}
-li{margin:3px 0}
-.hl{background:#fff3b0;padding:0 3px;border-radius:3px}
-table{border-collapse:collapse;width:100%;font-size:14.5px}
-td{padding:6px 8px;border-bottom:1px solid var(--line)}
-td.v{font-weight:700;white-space:nowrap}
-td.n{color:var(--muted);font-size:13px}
-tr.h td.v{color:var(--red)} tr.b td.v{color:var(--amber)}
-.f{font-size:11px;font-weight:700;border-radius:4px;padding:1px 6px}
-tr.h .f{color:var(--red);background:var(--redbg)} tr.b .f{color:var(--amber);background:var(--amberbg)} tr.ok .f{color:var(--green);background:var(--greenbg)}
-.img{background:#f2f5f9;border-left:4px solid var(--navy);padding:8px 12px;border-radius:0 6px 6px 0;font-size:15px}
-button{font:inherit;cursor:pointer;border-radius:8px}
-.voice{margin-top:12px;border:1px solid #6b4fa0;color:#6b4fa0;background:#fff;padding:7px 13px;font-size:14px}
-.voice.on{background:#6b4fa0;color:#fff}
-.q{margin-top:18px;border-top:1px solid var(--line);padding-top:14px;display:none}
-.q.show{display:block}
-.update{background:var(--amberbg);border-left:4px solid var(--amber);padding:9px 12px;border-radius:0 6px 6px 0;margin-bottom:10px;font-size:15px}
-.update b:first-child{color:var(--amber)}
-.qt{font-weight:600;margin-bottom:8px}
-.opt{display:block;width:100%;text-align:left;background:#fff;border:1.5px solid var(--line);padding:10px 12px;margin:7px 0;font-size:15px;color:var(--ink)}
-.opt:hover:not(:disabled){border-color:var(--navy)}
-.opt:disabled{cursor:default}
-.opt.right{border-color:var(--green);background:var(--greenbg)}
-.opt.wrong{border-color:var(--red);background:var(--redbg)}
-.exp{display:none;margin-top:8px;padding:10px 12px;border-radius:8px;font-size:14.5px;background:#f4f7fa}
-.exp.show{display:block}
-.exp .verdict{font-weight:700}
-.exp .verdict.ok{color:var(--green)} .exp .verdict.no{color:var(--red)}
-.term{color:var(--navy);font-weight:600}
-.pearl{display:none;margin-top:16px;background:var(--navy);color:#fff;border-radius:8px;padding:11px 14px;font-size:15px}
-.pearl.show{display:block}
-.pearl b{color:#ffd27a}
-.nav{display:flex;justify-content:space-between;gap:10px;margin-top:16px}
-.nav button{padding:10px 18px;border:1px solid var(--navy);background:#fff;color:var(--navy);font-size:15px}
-.nav button.next{background:var(--navy);color:#fff}
-.nav button:disabled{opacity:.35;cursor:default}
-.end{text-align:center;padding:30px 20px}
-.end .big{font-family:Georgia,serif;font-size:44px;color:var(--navy)}
-.end ul{text-align:left;max-width:520px;margin:14px auto}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+:root{--blue:#1565D8;--blue2:#0D47A1;--sky:#E8F1FF;--ink:#0B1F44;--mut:#5B6B88;--ok:#16A34A;--bad:#DC2626}
+html{background:#fff}html,body{min-height:100%}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:linear-gradient(180deg,#EAF2FF 0%,#fff 60%) fixed;color:var(--ink);min-height:100%;-webkit-user-select:none;user-select:none}
+.screen{display:none;min-height:100vh;min-height:100dvh;padding:20px 18px 28px;max-width:520px;margin:0 auto;flex-direction:column}
+.screen.on{display:flex}
+.btn{border:0;background:var(--blue);color:#fff;font-weight:700;font-size:18px;padding:16px;border-radius:14px;width:100%;box-shadow:0 6px 16px rgba(21,101,216,.3);cursor:pointer}
+.btn:active{transform:scale(.98)}
+.btn[disabled]{opacity:.4}
+/* intro */
+#intro{justify-content:center;text-align:center;gap:22px}
+.badge{display:inline-block;background:var(--sky);color:var(--blue);font-weight:700;font-size:13px;padding:6px 12px;border-radius:99px;letter-spacing:.5px}
+.qtitle{font-size:26px;font-weight:800;line-height:1.2}
+.prize{background:#fff;border:2px solid #D6E4FF;border-radius:20px;padding:22px 16px;box-shadow:0 10px 30px rgba(13,71,161,.08)}
+.prize .name{font-size:22px;font-weight:800;color:var(--blue2)}
+.prize .line{font-size:18px;margin-top:8px;line-height:1.4}
+.prize .money{font-size:40px;margin-top:10px;letter-spacing:4px}
+.big{font-size:28px;font-weight:800;color:var(--ok);white-space:nowrap}
+/* video */
+#video{justify-content:center;align-items:center;gap:14px;background:#0B1F44;max-width:none;color:#fff}
+.vwrap{position:relative;width:min(300px,78vw);aspect-ratio:9/17}
+.phone{position:absolute;inset:0;border-radius:36px;background:#111;padding:12px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.pscreen{position:relative;width:100%;height:100%;border-radius:26px;overflow:hidden;background:#fff;color:var(--ink)}
+.scene{position:absolute;inset:0;padding:22px 14px;transition:transform .6s ease,opacity .5s}
+.s-quiz .mini-bar{height:8px;border-radius:9px;background:#DCE8FF;margin:10px 0}
+.s-quiz .mini-bar i{display:block;height:100%;width:70%;background:var(--blue);border-radius:9px}
+.mini-q{font-size:13px;font-weight:700;margin:8px 0}
+.mini-o{border:1.5px solid #D6E4FF;border-radius:10px;padding:8px;font-size:12px;margin:6px 0}
+.s-tabs{background:#202124;transform:translateY(100%);padding:20px 12px}
+.tab{background:#fff;border-radius:12px;height:110px;margin:10px 0;padding:10px;font-size:12px;font-weight:700;color:#222}
+.tab.g{border:3px solid #10A37F}
+.s-gpt{background:#fff;transform:translateX(100%);padding:16px 12px}
+.gpt-h{font-weight:800;font-size:15px;color:#10A37F;border-bottom:1px solid #eee;padding-bottom:8px}
+.gpt-in{position:absolute;left:12px;right:12px;bottom:18px;border:1.5px solid #ccc;border-radius:20px;padding:10px 12px;font-size:12px;min-height:40px}
+.finger{position:absolute;width:34px;height:34px;border-radius:50%;background:rgba(255,213,79,.9);box-shadow:0 0 0 6px rgba(255,213,79,.35);opacity:0;transition:all .6s}
+.dq{position:absolute;inset:0;background:rgba(220,38,38,.93);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;opacity:0;transform:scale(1.2);transition:all .4s;padding:16px;color:#fff}
+.dq b{font-size:28px;font-weight:900}
+.dq span{font-size:15px;margin-top:8px;font-weight:600}
+.vcap{font-size:17px;font-weight:700;text-align:center;max-width:320px;min-height:48px}
+.vprog{width:min(300px,78vw);height:5px;background:rgba(255,255,255,.2);border-radius:5px;overflow:hidden}
+.vprog i{display:block;height:100%;width:0;background:#4FC3F7}
+.rec{font-size:12px;color:#9fb3d9;letter-spacing:1px}
+/* countdown */
+#count{justify-content:center;align-items:center}
+#cnum{font-size:140px;font-weight:900;color:var(--blue);animation:pop 1s ease infinite}
+@keyframes pop{0%{transform:scale(.4);opacity:0}30%{transform:scale(1.1);opacity:1}100%{transform:scale(1);opacity:.9}}
+/* quiz */
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.qn{font-weight:800;color:var(--blue2);font-size:15px}
+.acct{display:flex;align-items:center;gap:8px;background:#fff;border:2px solid #D6E4FF;border-radius:99px;padding:5px 12px 5px 5px;font-weight:800;position:relative}
+.acct .av{width:30px;height:30px;border-radius:50%;background:var(--blue);color:#fff;display:flex;align-items:center;justify-content:center;font-size:16px}
+.acct .plus{position:absolute;right:6px;top:-6px;color:var(--ok);font-weight:900;opacity:0}
+.acct .plus.go{animation:rise 1.2s ease}
+@keyframes rise{0%{opacity:0;transform:translateY(10px)}30%{opacity:1}100%{opacity:0;transform:translateY(-26px)}}
+.timer{height:12px;background:#DCE8FF;border-radius:12px;overflow:hidden}
+.timer i{display:block;height:100%;width:100%;background:linear-gradient(90deg,#1565D8,#42A5F5);border-radius:12px;transition:width .25s linear}
+.timer.low i{background:linear-gradient(90deg,#DC2626,#F87171)}
+.tleft{text-align:right;font-size:13px;color:var(--mut);font-weight:700;margin:4px 0 10px}
+.qtext{font-size:18px;font-weight:700;line-height:1.4;margin-bottom:14px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;width:100%;background:#fff;border:2px solid #D6E4FF;border-radius:14px;padding:13px 12px;margin-bottom:10px;font-size:15.5px;line-height:1.35;color:var(--ink);cursor:pointer}
+.opt .L{flex:0 0 28px;height:28px;border-radius:50%;background:var(--sky);color:var(--blue);font-weight:800;display:flex;align-items:center;justify-content:center;font-size:14px}
+.opt.ok{border-color:var(--ok);background:#ECFDF3}.opt.ok .L{background:var(--ok);color:#fff}
+.opt.bad{border-color:var(--bad);background:#FEF2F2}.opt.bad .L{background:var(--bad);color:#fff}
+.opt[disabled]{cursor:default}
+.verdict{font-size:20px;font-weight:900;margin:6px 0 8px}
+.verdict.ok{color:var(--ok)}.verdict.bad{color:var(--bad)}
+.exp{background:#F4F8FF;border:1.5px solid #D6E4FF;border-radius:14px;padding:12px;font-size:14.5px;line-height:1.45;margin-bottom:14px}
+.exp h4{font-size:13px;color:var(--blue2);letter-spacing:.4px;margin:6px 0 4px}
+.exp p{margin-bottom:6px}
+#feedback{display:none}
+/* result */
+#result,#disq{justify-content:center;text-align:center;gap:16px}
+.rbig{font-size:64px}
+.rscore{font-size:22px;font-weight:800}
+.rmoney{font-size:34px;font-weight:900}
+.card{background:#fff;border:2px solid #D6E4FF;border-radius:20px;padding:20px}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <div class="bar"><span id="where"></span><span id="score"></span></div>
-  <div class="prog"><i id="pbar"></i></div>
-  <div id="stage"></div>
-  <div class="nav">
-    <button id="prev">◂ Previous</button>
-    <button id="next" class="next">Next case ▸</button>
+
+<section class="screen on" id="intro">
+  <div><span class="badge">CARDIOLOGY QUIZ</span></div>
+  <div class="qtitle">Valve Disease, ARF &amp; RHD</div>
+  <div class="prize">
+    <div class="name">Mrs. Martha Owusu</div>
+    <div class="line">Score <b>80%</b> and above to win <span class="big">GHC 50</span></div>
+    <div class="money">💰💵💸</div>
   </div>
-</div>
+  <button class="btn" id="startBtn">Start</button>
+</section>
+
+<section class="screen" id="video">
+  <div class="rec">● RULE VIDEO</div>
+  <div class="vwrap">
+    <div class="phone"><div class="pscreen">
+      <div class="scene s-quiz" id="sQuiz">
+        <div style="font-size:11px;font-weight:800;color:#1565D8">Question 3 / 10 · 👤 GHC 10</div>
+        <div class="mini-bar"><i id="miniBar"></i></div>
+        <div class="mini-q">Which finding is Beck's triad?</div>
+        <div class="mini-o">A) …</div><div class="mini-o">B) …</div><div class="mini-o">C) …</div><div class="mini-o">D) …</div>
+      </div>
+      <div class="scene s-tabs" id="sTabs">
+        <div style="color:#fff;font-size:12px;font-weight:700">Switching tabs…</div>
+        <div class="tab">📝 Quiz</div>
+        <div class="tab g">🤖 ChatGPT</div>
+      </div>
+      <div class="scene s-gpt" id="sGpt">
+        <div class="gpt-h">ChatGPT</div>
+        <div class="gpt-in" id="gptType"></div>
+      </div>
+      <div class="finger" id="finger"></div>
+      <div class="dq" id="dq"><b>❌ DISQUALIFIED</b><span>Left the quiz tab</span><span style="font-size:22px;margin-top:12px">💰 GHC 0</span></div>
+    </div></div>
+  </div>
+  <div class="vcap" id="vcap">Here is the rule…</div>
+  <div class="vprog"><i id="vprog"></i></div>
+</section>
+
+<section class="screen" id="count"><div id="cnum">3</div></section>
+
+<section class="screen" id="quiz">
+  <div class="top">
+    <div class="qn" id="qn">Question 1 / 10</div>
+    <div class="acct"><div class="av">👤</div><span id="bal">GHC 0</span><span class="plus" id="plus">+5</span></div>
+  </div>
+  <div class="timer" id="timer"><i id="tbar"></i></div>
+  <div class="tleft" id="tleft">60s</div>
+  <div class="qtext" id="qtext"></div>
+  <div id="opts"></div>
+  <div id="feedback">
+    <div class="verdict" id="verdict"></div>
+    <div class="exp" id="exp"></div>
+    <button class="btn" id="nextBtn">Next</button>
+  </div>
+</section>
+
+<section class="screen" id="result">
+  <div class="rbig" id="rEmoji"></div>
+  <div class="card">
+    <div class="rscore" id="rScore"></div>
+    <div class="rmoney" id="rMoney" style="margin-top:10px"></div>
+    <div id="rMsg" style="margin-top:10px;font-size:16px;color:var(--mut)"></div>
+  </div>
+</section>
+
+<section class="screen" id="disq">
+  <div class="rbig">❌</div>
+  <div class="card">
+    <div class="rscore" style="color:var(--bad)">DISQUALIFIED</div>
+    <div style="margin-top:10px;font-size:16px">You left the quiz tab.</div>
+    <div class="rmoney" style="margin-top:10px;color:var(--bad)">GHC 0</div>
+  </div>
+</section>
 
 <script>
-/* v: [label, value, normal, flag h|b|ok] */
-const CASES=[
-{
-  title:"The okada rider", setting:"ED, Kumasi · arrived 2 h after injury",
-  pc:"Kwame, 24 M, motorbike rider, skidded into a gutter. <span class='hl'>Left upper abdominal pain spreading to the left shoulder tip.</span>",
-  exam:["Cold, clammy; capillary refill 4 s","<span class='hl'>Tender left lower ribs (9–11)</span>","LUQ tenderness with guarding","GCS 14, confused"],
-  v:[["Heart rate","132/min","60–100","h"],["Blood pressure","84/50","SBP ≥ 90","h"],["Resp. rate","28/min","12–20","h"],["Hb","8.6 g/dL","13–17","h"],["Lactate","5.4 mmol/L","< 2","h"],["Base deficit","−8","−2 to +2","h"]],
-  img:"FAST: <span class='hl'>free fluid in LUQ and pelvis</span>.",
-  qs:[
-    {q:"Which ATLS class of hemorrhagic shock is he in?",o:["Class I","Class II","Class III","Class IV"],a:2,
-     e:"HR 120–140, falling BP, confusion and base deficit −6 to −10 together mean <b>Class III</b>, about 30–40% blood loss. Class IV would show HR >140 and lethargy."},
-    {q:"Which organ is most likely injured?",o:["Liver","Spleen","Left kidney","Pancreas"],a:1,
-     e:"The spleen sits under the left ribs 9–11 and is the <b>commonest organ injured in blunt trauma</b>. The shoulder pain is <span class='term'>Kehr's sign</span>: blood irritating the diaphragm, felt in the shoulder."},
-    {upd:"After 1 L fluid + 2 units blood, HR drops to 112 and then <b>rises back to 136</b>. BP 78/46.",
-     q:"What is the next step?",o:["CT abdomen to grade the injury","Admit for observation","Immediate laparotomy + massive transfusion + TXA","Diagnostic peritoneal lavage"],a:2,
-     e:"<b>Unstable + positive FAST = laparotomy.</b> He is a <span class='term'>transient responder</span> (improves then worsens), so he is still bleeding. Give balanced blood products and <span class='term'>tranexamic acid</span> within 3 h. An unstable patient never goes to CT."}
-  ],
-  pearl:"After splenectomy, vaccinate against pneumococcus, meningococcus and Hib."
-},
-{
-  title:"The belted passenger", setting:"ED · head-on collision",
-  pc:"Ama, 35 F, front-seat passenger. RUQ and periumbilical pain.",
-  exam:["Alert, talking","<span class='hl'>Seatbelt-shaped bruise across lower abdomen</span>","RUQ tenderness, <b>no</b> guarding"],
-  v:[["Heart rate","98/min","60–100","ok"],["Blood pressure","124/78","~120/80","ok"],["Hb","11.4 g/dL","12–15","b"],["ALT","410 U/L","7–56","h"],["WBC","9.0","4–11","ok"]],
-  img:"FAST equivocal. CT: <span class='hl'>Grade III liver laceration</span>, no contrast blush, no free air.",
-  qs:[
-    {q:"Best management now?",o:["Laparotomy and liver repair","Non-operative management with serial exams","Discharge with analgesia","Pringle manoeuvre"],a:1,
-     e:"She is <b>stable</b> with no peritonitis, and CT shows no active bleeding (<span class='term'>blush</span> = contrast leaking from a vessel). Most liver injuries are managed <span class='term'>non-operatively (NOM)</span> with repeated exams and Hb checks."},
-    {q:"The seatbelt bruise should make you worry about…",o:["Splenic rupture","Bowel injury and lumbar spine fracture","Diaphragm rupture","Urethral injury"],a:1,
-     e:"The seatbelt sign raises the risk of <b>hollow-organ (bowel) injury</b> and a lumbar <span class='term'>Chance fracture</span>. CT findings in bowel injury can be subtle."},
-    {upd:"20 h later: temp <b>38.4 °C</b>, HR <b>118</b>, <b>diffuse guarding and rebound</b>, WBC <b>17.8</b>. Hb unchanged at 11.0.",
-     q:"What has happened?",o:["Liver re-bleeding","Delayed small-bowel perforation","Normal post-injury inflammation","Pancreatitis"],a:1,
-     e:"Hb is stable, so it isn't bleeding. Fever, high WBC and generalised peritonitis mean bowel contents are leaking. <b>Generalised peritonitis is an indication for laparotomy.</b>"}
-  ],
-  pearl:"NOM is not 'no management'. Repeated examination is the test."
-},
-{
-  title:"The handlebar", setting:"District hospital · 11-year-old boy",
-  pc:"Kofi, 11, fell off his bicycle; <span class='hl'>handlebar hit his upper abdomen</span>. Seen 3 h later, walking, mild pain.",
-  exam:["Playful, alert","<span class='hl'>Small round epigastric bruise</span>","Soft abdomen, mild tenderness"],
-  v:[["Heart rate","104/min","70–110 (age 11)","ok"],["Blood pressure","108/68","normal for age","ok"],["Amylase","82 U/L","30–110","ok"]],
-  img:"No imaging done. He was sent home.",
-  qs:[
-    {q:"Does the normal amylase rule out pancreatic injury?",o:["Yes, normal amylase excludes it","No, amylase may be normal early","Yes, if the child looks well","Only if lipase is also normal"],a:1,
-     e:"Amylase can be <b>normal in the first hours</b>. The pancreas is <span class='term'>retroperitoneal</span> (behind the abdominal lining), so signs come late. <b>Children also compensate well</b> until they crash."},
-    {upd:"Returns <b>48 h later</b>: vomiting, pain boring to the back, HR 126, temp 38.2 °C, <b>amylase 940</b>. CT: <span class='hl'>pancreatic body transection</span> + duodenal hematoma.",
-     q:"Which test best shows whether the main pancreatic duct is injured?",o:["Repeat FAST","Plain abdominal X-ray","MRCP / ERCP","Serum lipase"],a:2,
-     e:"<span class='term'>MRCP</span> (MRI of the ducts) or <span class='term'>ERCP</span> (dye via an endoscope) defines duct injury. Distal duct injury → <b>distal pancreatectomy</b>, spleen-preserving in children where possible."}
-  ],
-  pearl:"Handlebar to the epigastrium means pancreas and duodenum until proven otherwise."
-},
-{
-  title:"The crush at the site", setting:"ED · pelvis crushed by a reversing truck",
-  pc:"Yaw, 42 M. Severe pelvic pain. <span class='hl'>Can't pass urine.</span>",
-  exam:["<span class='hl'>Blood at the urethral meatus</span>","<span class='hl'>Butterfly bruise on perineum/scrotum</span>","Unstable pelvis","Nurse about to insert a urinary catheter"],
-  v:[["Heart rate","118/min","60–100","h"],["Blood pressure","98/64","~120/80","b"],["Hb","10.8 g/dL","13–17","h"]],
-  img:"Pelvic X-ray: <span class='hl'>open-book pelvic fracture</span>.",
-  qs:[
-    {q:"What should happen with the urinary catheter?",o:["Insert it to monitor urine output","Insert with extra lubricant","Stop: do a retrograde urethrogram first","Insert a smaller catheter"],a:2,
-     e:"Blood at the meatus + perineal bruise + inability to void suggests <b>urethral injury</b>. A catheter can turn a partial tear into a complete one. Confirm with a <span class='term'>retrograde urethrogram</span> (dye up the urethra) and drain with a <span class='term'>suprapubic catheter</span>."},
-    {q:"Immediate step to reduce pelvic bleeding?",o:["Pelvic binder","Repeated pelvic springing","Urgent CT","Tight abdominal bandage"],a:0,
-     e:"A <span class='term'>pelvic binder</span> at the level of the greater trochanters closes the open pelvic ring and limits bleeding. Examine the pelvis once only, because repeated springing restarts bleeding."},
-    {upd:"Cystogram: contrast <b>spreads around bowel loops</b> in the abdomen.",
-     q:"This bladder injury needs…",o:["Catheter drainage only","Surgical repair","Antibiotics only","Observation"],a:1,
-     e:"Contrast in the abdominal cavity means an <span class='term'>intraperitoneal</span> rupture, which <b>needs surgery</b>. An extraperitoneal rupture (leak only around the bladder) usually heals with catheter drainage."}
-  ],
-  pearl:"Look at the meatus before the catheter. Blood there means STOP."
-},
-{
-  title:"The knife below the ribs", setting:"ED, Accra · Saturday night",
-  pc:"Kojo, 28 M, one stab wound: <span class='hl'>left 7th intercostal space, anterior axillary line</span>.",
-  exam:["Comfortable, talking","No evisceration","Tender only around the wound, no peritonitis"],
-  v:[["Heart rate","92/min","60–100","ok"],["Blood pressure","128/80","~120/80","ok"],["SpO₂","96%","≥ 95%","ok"]],
-  img:"Chest X-ray normal. FAST negative.",
-  qs:[
-    {q:"Which structure is most at risk of being missed here?",o:["Right kidney","Left hemidiaphragm","Bladder","Appendix"],a:1,
-     e:"This is a <span class='term'>thoracoabdominal</span> wound (between the nipple line and costal margin). <b>Diaphragm injuries are commoner on the left</b> and are easily missed on X-ray and CT."},
-    {q:"Best next step?",o:["Immediate laparotomy","Discharge home","Diagnostic laparoscopy","Repeat FAST only"],a:2,
-     e:"He is stable with no peritonitis, so there is no need for open surgery. A <span class='term'>laparoscopy</span> (keyhole camera) lets you look directly at the diaphragm."},
-    {upd:"Laparoscopy: <b>2 cm tear in the left diaphragm</b>, nothing else.",
-     q:"Why must it be repaired?",o:["It causes immediate bleeding","Bowel can herniate into the chest later and strangulate","It always causes pneumothorax","It doesn't need repair"],a:1,
-     e:"Diaphragm injuries <b>may present months or years later</b> with stomach or colon herniation. They <b>always require operative repair</b>. (Note: if he had arrived with <span class='term'>evisceration</span>, that alone would mean laparotomy.)"}
-  ],
-  pearl:"Gunshot wounds carry higher morbidity than stab wounds, so the threshold for surgery is lower."
-},
-{
-  title:"The long night in theatre", setting:"Theatre · gunshot wound, 90 min into laparotomy",
-  pc:"Mensah, 31 M. Multiple bowel holes, liver bleed. <span class='hl'>12 units red cells given, little plasma</span>. Diffuse oozing from all raw surfaces.",
-  exam:["Surgeon plans to repair every hole and do two anastomoses","Patient cold to touch"],
-  v:[["Core temp","34.6 °C","36.5–37.5","h"],["pH","7.11","7.35–7.45","h"],["INR","2.3","0.8–1.2","h"],["Platelets","68","150–400","h"],["Ionised Ca","0.86 mmol/L","1.1–1.3","h"]],
-  img:"Intra-operative decision. No imaging.",
-  qs:[
-    {q:"Hypothermia + acidosis + coagulopathy is called…",o:["SIRS","The lethal triad","Cushing's triad","Beck's triad"],a:1,
-     e:"The <b>lethal triad</b>: cold stops clotting enzymes working, acid weakens clotting and the heart, and bleeding worsens both. Each feeds the others."},
-    {q:"What should the surgeon do?",o:["Complete all repairs and anastomoses","Damage control: pack, control contamination, temporary closure","Close the abdomen fully and wait","Give crystalloid and continue"],a:1,
-     e:"<span class='term'>Damage control surgery</span>: stop bleeding (packing), stop contamination (staple off the bowel), temporary closure. Then warm and correct in ICU, and return for definitive repair."},
-    {upd:"ICU day 1: abdomen tense, <b>bladder pressure 27 mmHg</b>, urine output 5 mL/h, airway pressures rising.",
-     q:"Diagnosis and treatment?",o:["Sepsis, so antibiotics","Abdominal compartment syndrome, so decompressive laparotomy","Kidney failure, so dialysis","Pneumothorax, so chest drain"],a:1,
-     e:"Raised <span class='term'>intra-abdominal pressure</span> (measured via the bladder; normal ~5–7 mmHg) with organ failure is <b>abdominal compartment syndrome</b>. Treat it by re-opening the abdomen."}
-  ],
-  pearl:"Replace calcium. Citrate in stored blood binds it."
-},
-{
-  title:"The grandma who's 'fine'", setting:"ED · fell down 4 steps at home",
-  pc:"Mrs Esi, 74 F. Left flank pain. Says she 'doesn't want to bother anyone'.",
-  exam:["On <span class='hl'>warfarin</span> (AF) and <span class='hl'>bisoprolol</span> (beta-blocker)","<span class='hl'>Usual BP 165/95</span>","Left flank bruise, loin tenderness","Urine dipstick: blood ++"],
-  v:[["Heart rate","84/min","60–100","ok"],["Blood pressure","112/70","her usual 165/95","b"],["INR","3.6","target 2–3","h"],["Hb","10.2 g/dL","12–15","h"]],
-  img:"Not done yet.",
-  qs:[
-    {q:"How should you read her vital signs?",o:["Reassuring, she can go home","Possibly shocked: relative hypotension and the beta-blocker masks tachycardia","Normal for her age","Only the INR matters"],a:1,
-     e:"A BP ~50 mmHg below <i>her</i> baseline is <span class='term'>relative hypotension</span>. <b>Beta-blockers stop the heart speeding up</b>, so a normal HR hides shock."},
-    {q:"Best plan?",o:["Discharge with follow-up","CT, reverse anticoagulation, admit","Immediate laparotomy","Repeat bloods in a week"],a:1,
-     e:"Elderly patient + anticoagulant means a <b>lower threshold for imaging and admission</b>. Reverse warfarin (vitamin K + PCC or FFP)."},
-    {upd:"CT: <b>Grade III left kidney laceration</b>, no active bleeding. Stable.",
-     q:"Management?",o:["Nephrectomy","Conservative management with monitoring","Laparotomy to explore","Discharge"],a:1,
-     e:"<b>Most renal injuries are managed conservatively</b>. The amount of <span class='term'>hematuria</span> (blood in urine) <b>doesn't correlate with severity</b>, so trust the CT grade and the vitals."}
-  ],
-  pearl:"Normal numbers can lie in the elderly. Compare with their own baseline."
-}
-];
+const DATA = {"title": "Valve Disease, ARF & RHD", "qs": [{"q": "Which combination of clinical criteria is required under the Duckett-Jones criteria to establish a primary diagnosis of Acute Rheumatic Fever (ARF)?", "o": ["2 Major criteria OR 1 Major + 2 Minor criteria, PLUS mandatory supporting evidence of a recent Group A Streptococcal infection", "1 Major + 1 Minor criterion without requiring evidence of preceding streptococcal infection", "3 Minor criteria alone in the presence of an isolated elevated ESR", "Presence of migratory polyarthralgia and fever designated as two major criteria"], "a": 0, "why": "Establishing a diagnosis of primary ARF requires 2 Major criteria OR 1 Major + 2 Minor criteria, along with supporting laboratory evidence of a recent Group A streptococcal infection (e.g., positive throat culture, elevated/rising ASO titer).", "others": [["B", "Supporting evidence of a recent Group A streptococcal pharyngitis is mandatory for a primary diagnosis."], ["C", "Three minor criteria alone are insufficient to satisfy diagnostic thresholds."], ["D", "Arthralgia and fever are categorized as Minor criteria, not Major criteria."]]}, {"q": "What is the relative order of frequency of cardiac valve involvement in Rheumatic Heart Disease (RHD)?", "o": ["Aortic > Mitral > Pulmonary > Tricuspid", "Mitral > Aortic > Tricuspid > Pulmonary", "Tricuspid > Mitral > Aortic > Pulmonary", "Mitral > Tricuspid > Aortic > Pulmonary"], "a": 1, "why": "Rheumatic valvulitis affects cardiac valves in order of decreasing frequency: Mitral > Aortic > Tricuspid > Pulmonary.", "others": [["A, C, & D", "Reversals or misplacements of the documented pathological order of frequency."]]}, {"q": "What is the recommended duration of secondary penicillin prophylaxis in a patient who experienced Acute Rheumatic Fever with Carditis but NO persistent valvular heart disease?", "o": ["5 years or until age 21, whichever is longer", "10 years or until adulthood, whichever is longer", "Minimum 10 years or until age 40", "1 year of continuous monthly intramuscular injections"], "a": 1, "why": "For rheumatic fever WITH carditis but WITHOUT persistent valvular disease, secondary prophylaxis (e.g., Intramuscular Benzathine Penicillin G every 4 weeks) is recommended for 10 years or until adulthood, whichever is longer.", "others": [["A", "This shorter duration (5 years or until age 21) applies to rheumatic fever WITHOUT carditis."], ["C", "Applies to patients with carditis AND persistent valvular heart disease."], ["D", "1 year is insufficient to prevent recurrences."]]}, {"q": "Which echocardiographic finding or clinical feature represents an absolute CONTRAINDICATION to performing Percutaneous Mitral Balloon Valvotomy (PMBV) in severe Mitral Stenosis?", "o": ["Mitral Valve Area (MVA) <1.0 cm²", "Presence of a Left Atrial Appendage (LAA) thrombus or >2+ Mitral Regurgitation", "Mean transvalvular gradient >10 mmHg", "Pulmonary artery systolic pressure >50 mmHg"], "a": 1, "why": "PMBV is contraindicated in the presence of a Left Atrial Appendage (LAA) thrombus (due to stroke risk) or more than 2+ coexisting Mitral Regurgitation.", "others": [["A, C, & D", "MVA <1.0 cm², high mean gradients, and pulmonary hypertension represent indications for intervention rather than contraindications."]]}, {"q": "Which pair of physical exam findings on cardiac auscultation indicates that the mitral valve leaflets remain mobile and pliable in Rheumatic Mitral Stenosis?", "o": ["Soft, muffled S1 and absent S2", "Loud S1 and a high-pitched Opening Snap", "Pansystolic murmur radiating to the axilla", "Continuous machinery-like murmur in the left infraclavicular area"], "a": 1, "why": "A loud S1 and a high-pitched Opening Snap occur when mobile, pliable valve leaflets snap open and closed under high left atrial pressure; if the valve becomes heavily calcified or immobile, S1 becomes soft and the opening snap disappears.", "others": [["A", "Soft S1 indicates rigid, calcified leaflets or coexisting mitral regurgitation."], ["C", "Describes Mitral Regurgitation."], ["D", "Describes a Patent Ductus Arteriosus (PDA)."]]}, {"q": "What is the classic echocardiographic threshold defining \"Critical\" Aortic Stenosis that serves as a standard indication for Aortic Valve Replacement (AVR)?", "o": ["Aortic Valve Area <1.5 cm²", "Aortic Valve Area <0.75 cm² (or <0.04 cm²/m² BSA)", "Transvalvular mean gradient <15 mmHg", "Left Ventricular Ejection Fraction >65% in an asymptomatic patient"], "a": 1, "why": "Critical Aortic Stenosis is defined as an Aortic Valve Area <0.75 cm² (or <0.04 cm²/m² BSA), which, along with symptom onset or LV dysfunction, forms a Class 1 indication for AVR.", "others": [["A", "Represents mild-to-moderate stenosis threshold."], ["C", "Severe AS typically exhibits a mean gradient >40 mmHg or peak velocity >4.0 m/s."], ["D", "Normal LVEF without symptoms does not meet surgical criteria unless valve area is critical or undergoing other cardiac surgery."]]}, {"q": "A patient with chronic severe Aortic Regurgitation exhibits alternating flushing and paling of the skin at the nail bed under light pressure. What is this eponymous sign called?", "o": ["Corrigan’s sign", "De Musset’s sign", "Quincke’s sign", "Duroziez’s sign"], "a": 2, "why": "Quincke’s sign is capillary pulsations seen as alternate flushing and paling at the nail beds.", "others": [["A", "Corrigan's sign is the visible \"dancing\" carotid pulsation."], ["B", "De Musset's sign is head nodding synchronous with arterial pulsation."], ["D", "Duroziez's sign is a to-and-fro double murmur heard over compressed femoral arteries."]]}, {"q": "Which structural myocardial adaptation occurs as the primary compensatory mechanism in chronic Aortic Stenosis to maintain cardiac output and normalize LV wall stress?", "o": ["Replication of sarcomeres in series leading to eccentric hypertrophy and cavity dilation", "Replication of sarcomeres in parallel leading to concentric Left Ventricular Hypertrophy (LVH)", "Rapid thinning of the posterior wall with loss of peak systolic pressure", "Obliteration of the left ventricular outflow tract by fibrofatty infiltration"], "a": 1, "why": "In response to pressure overload from aortic stenosis, the left ventricle replicates sarcomeres in parallel, causing concentric LVH to normalize systolic wall stress.", "others": [["A", "Replication of sarcomeres in series causes eccentric hypertrophy in volume overload states (e.g., Aortic or Mitral Regurgitation)."], ["C", "Thinning of the wall indicates end-stage myocardial failure rather than compensation."], ["D", "Describes Arrhythmogenic Right Ventricular Dysplasia (ARVD), not AS compensation."]]}, {"q": "Under the ACC/AHA guideline parameters cited in the lecture for Chronic Severe Aortic Regurgitation, which Left Ventricular dimension threshold represents a Class 1 indication for Aortic Valve Replacement (AVR) in an asymptomatic patient?", "o": ["Left Ventricular End-Systolic Dimension (LVSD) >55 mm (>5.5 cm)", "Left Ventricular End-Diastolic Dimension (LVDD) <50 mm", "Left Ventricular Ejection Fraction (LVEF) >65%", "Aortic Root Diameter <35 mm"], "a": 0, "why": "Class 1 indications for AVR in chronic severe AR include symptoms, LV systolic dysfunction (subnormal EF at rest), marked LV dilation (LVSD >55 mm / >5.5 cm or LVDD >75 mm / >7.5 cm), or aortic root dilation (>50 mm).", "others": [["B", "LVDD threshold for surgery is >75 mm (>7.5 cm), not <50 mm."], ["C", "Subnormal LVEF (<50%) is an indication; >65% is normal."], ["D", "Aortic root diameter threshold is >50–55 mm."]]}, {"q": "According to the clinical summary points for Chronic Mitral Regurgitation in the lecture deck, what is the key principle regarding medical pharmacological therapy?", "o": ["Chronic ACE inhibitor monotherapy reverses severe organic mitral regurgitation", "Long-term digoxin therapy halts progressive left atrial remodeling", "There is no effective medical therapy to alter disease progression in chronic organic MR; surgical repair is always preferable when indicated", "High-dose beta-blockers restore chordal integrity and eliminate regurgitation"], "a": 2, "why": "The lecture summary explicitly states: \"There is no medical therapy for chronic MR\" and \"Repair is always preferable\", meaning medical therapy cannot prevent disease progression and definitive intervention requires surgery.", "others": [["A, B, & D", "Pharmacological agents (vasodilators, diuretics) can reduce symptoms or preload/afterload in acute or decompensated states, but do not cure or reverse chronic organic structural MR."]]}]};
+const KEY = 'quiz_' + DATA.title;
+const PER = 60, REWARD = 5, PASS = 0.8;
+let qs = [], idx = 0, score = 0, timer = null, tStart = 0, answered = false, live = false, done = false;
 
-const state=CASES.map(c=>c.qs.map(()=>null));
-let cur=0, speaking=null;
-const $=id=>document.getElementById(id);
+const $ = id => document.getElementById(id);
+function show(id){ document.querySelectorAll('.screen').forEach(s => s.classList.toggle('on', s.id === id)); window.scrollTo(0,0); }
+function store(v){ try{ localStorage.setItem(KEY, JSON.stringify(v)); }catch(e){} }
+function load(){ try{ return JSON.parse(localStorage.getItem(KEY)); }catch(e){ return null; } }
 
-function scoreTxt(){
-  let r=0,t=0;state.forEach(c=>c.forEach(a=>{if(a!==null){t++;if(a.ok)r++;}}));
-  const total=state.reduce((s,c)=>s+c.length,0);
-  return `Score ${r}/${t} · ${total} questions`;
-}
-
-function show(i){
-  if(speaking)speechSynthesis.cancel();
-  cur=i;
-  window.scrollTo({top:0});
-  $('prev').disabled=i===0;
-  if(i===CASES.length){return showEnd();}
-  $('next').textContent=i===CASES.length-1?'Finish ▸':'Next case ▸';
-  $('next').style.display='';
-  const c=CASES[i];
-  $('where').textContent=`Case ${i+1} of ${CASES.length}`;
-  $('pbar').style.width=((i+1)/CASES.length*100)+'%';
-  $('score').textContent=scoreTxt();
-  const vit=c.v.map(x=>`<tr class="${x[3]}"><td>${x[0]}</td><td class="v">${x[1]}</td><td class="n">${x[2]}</td><td><span class="f">${x[3]==='h'?'HIGH RISK':x[3]==='b'?'BORDERLINE':'NORMAL'}</span></td></tr>`).join('');
-  const qs=c.qs.map((q,j)=>`
-    <div class="q" id="q${j}">
-      ${q.upd?`<div class="update"><b>Update:</b> ${q.upd}</div>`:''}
-      <div class="qt">Q${j+1}. ${q.q}</div>
-      ${q.o.map((o,k)=>`<button class="opt" data-q="${j}" data-k="${k}">${String.fromCharCode(65+k)}. ${o}</button>`).join('')}
-      <div class="exp" id="e${j}"></div>
-    </div>`).join('');
-  $('stage').innerHTML=`
-  <div class="card">
-    <div class="head"><small>Patient report</small><h1>${c.title}</h1><div>${c.setting}</div></div>
-    <div class="body">
-      <div id="rep">
-        <p>${c.pc}</p>
-        <h3>Findings</h3><ul>${c.exam.map(e=>`<li>${e}</li>`).join('')}</ul>
-        <h3>Numbers</h3><table>${vit}</table>
-        <h3>Imaging</h3><div class="img">${c.img}</div>
-      </div>
-      <button class="voice" id="vbtn">🔊 Listen to report</button>
-      ${qs}
-      <div class="pearl" id="pearl"><b>Take-home:</b> ${c.pearl}</div>
-    </div>
-  </div>`;
-  $('vbtn').onclick=()=>speak($('vbtn'));
-  // restore answered state
-  let open=0;
-  c.qs.forEach((q,j)=>{
-    if(state[i][j]!==null){paint(j,state[i][j].k);open=j+1;}
+// shuffle options so the answer letter is not always the same; remap the letters in the explanations
+function shuffle(a){ for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
+function prep(){
+  qs = DATA.qs.map(q => {
+    const order = shuffle([0,1,2,3]);               // new position k shows old option order[k]
+    const newOf = {}; order.forEach((old,k) => newOf['ABCD'[old]] = 'ABCD'[k]);
+    const others = q.others.map(([labs, txt]) => {
+      const ls = labs.match(/[A-D]/g).map(l => newOf[l]).sort();
+      return [ls.length > 1 ? ls.slice(0,-1).join(', ') + ' & ' + ls[ls.length-1] : ls[0], txt.replace(/\b([A-D]):/g, (m,l)=>newOf[l]+':')];
+    }).sort((a,b)=>a[0].localeCompare(b[0]));
+    return { q:q.q, o:order.map(i => q.o[i]), a:order.indexOf(q.a), why:q.why, others };
   });
-  for(let j=0;j<=Math.min(open,c.qs.length-1);j++)$('q'+j).classList.add('show');
-  if(open===c.qs.length)$('pearl').classList.add('show');
 }
 
-function paint(j,k){
-  const q=CASES[cur].qs[j];
-  document.querySelectorAll(`.opt[data-q="${j}"]`).forEach(b=>{
-    b.disabled=true;const bk=+b.dataset.k;
-    if(bk===q.a)b.classList.add('right');else if(bk===k)b.classList.add('wrong');
+function money(){ return score * REWARD; }
+
+// ---------- disqualification ----------
+function disqualify(){
+  if(!live || done) return;
+  live = false; done = true; clearInterval(timer);
+  store({state:'dq'});
+  show('disq');
+}
+document.addEventListener('visibilitychange', () => { if(document.hidden) disqualify(); });
+window.addEventListener('pagehide', disqualify);
+
+// ---------- start / rule video ----------
+$('startBtn').onclick = () => { prep(); live = true; playVideo(); };
+
+function playVideo(){
+  show('video');
+  const steps = [
+    [0,    () => { cap('During the quiz the timer is running…'); }],
+    [1800, () => { finger(46, 92, true); cap('If you switch tabs…'); }],
+    [2600, () => { $('sTabs').style.transform='translateY(0)'; finger(50, 64, true); }],
+    [3700, () => { $('sGpt').style.transform='translateX(0)'; finger(50,50,false); cap('…to type the question into ChatGPT…'); typeIt('What is the answer to question 3?'); }],
+    [6100, () => { const d=$('dq'); d.style.opacity=1; d.style.transform='scale(1)'; cap('= DISQUALIFIED. All money lost. Stay on this page!'); }],
+    [8600, () => countdown()]
+  ];
+  steps.forEach(([t,f]) => setTimeout(f, t));
+  const t0 = Date.now(), pi = setInterval(() => { const p = Math.min(1,(Date.now()-t0)/8600); $('vprog').style.width = p*100+'%'; $('miniBar').style.width = (70 - p*40)+'%'; if(p>=1) clearInterval(pi); }, 50);
+}
+function cap(s){ $('vcap').textContent = s; }
+function finger(xp, yp, on){ const f=$('finger'); f.style.left = `calc(${xp}% - 17px)`; f.style.top = `calc(${yp}% - 17px)`; f.style.opacity = on?1:0; }
+function typeIt(s){ let i=0; const el=$('gptType'); const t=setInterval(()=>{ el.textContent = s.slice(0, ++i); if(i>=s.length) clearInterval(t); }, 55); }
+
+function countdown(){
+  show('count'); let n = 3; $('cnum').textContent = n;
+  const t = setInterval(() => {
+    n--;
+    if(n <= 0){ clearInterval(t); show('quiz'); ask(); return; }
+    const c = $('cnum'); c.textContent = n; c.style.animation='none'; void c.offsetWidth; c.style.animation='';
+  }, 1000);
+}
+
+// ---------- questions ----------
+function ask(){
+  const q = qs[idx]; answered = false;
+  $('qn').textContent = `Question ${idx+1} / ${qs.length}`;
+  $('qtext').textContent = q.q;
+  $('feedback').style.display = 'none';
+  const box = $('opts'); box.innerHTML = '';
+  q.o.forEach((txt, i) => {
+    const b = document.createElement('button'); b.className = 'opt';
+    b.innerHTML = `<span class="L">${'ABCD'[i]}</span><span></span>`; b.lastChild.textContent = txt;
+    b.onclick = () => answer(i); box.appendChild(b);
   });
-  const ok=k===q.a;
-  const e=$('e'+j);
-  e.innerHTML=`<span class="verdict ${ok?'ok':'no'}">${ok?'✓ Correct.':'✗ Not quite. Answer: '+String.fromCharCode(65+q.a)+'.'}</span> ${q.e}`;
-  e.classList.add('show');
+  tStart = Date.now(); tick(); clearInterval(timer); timer = setInterval(tick, 250);
+}
+function tick(){
+  const left = Math.max(0, PER - (Date.now()-tStart)/1000);
+  $('tbar').style.width = (left/PER*100) + '%';
+  $('timer').classList.toggle('low', left <= 10);
+  $('tleft').textContent = Math.ceil(left) + 's';
+  if(left <= 0 && !answered) answer(-1);
+}
+function answer(i){
+  if(answered) return; answered = true; clearInterval(timer);
+  const q = qs[idx], btns = $('opts').children;
+  [...btns].forEach((b,k) => { b.disabled = true; if(k===q.a) b.classList.add('ok'); else if(k===i) b.classList.add('bad'); });
+  const right = i === q.a;
+  if(right){ score++; $('bal').textContent = 'GHC ' + money(); const p=$('plus'); p.classList.remove('go'); void p.offsetWidth; p.classList.add('go'); }
+  const v = $('verdict'); v.className = 'verdict ' + (right?'ok':'bad');
+  v.textContent = right ? '✅ Correct! +GHC 5' : (i < 0 ? '⏰ Time up — no answer' : '❌ Wrong');
+  const e = $('exp'); e.innerHTML = '';
+  const h = (t) => { const x=document.createElement('h4'); x.textContent=t; e.appendChild(x); };
+  const p = (t) => { const x=document.createElement('p'); x.textContent=t; e.appendChild(x); };
+  h(`WHY ${'ABCD'[q.a]} IS CORRECT`); p(q.why);
+  if(q.others.length){ h('WHY THE OTHERS ARE WRONG'); q.others.forEach(([l,t]) => p(`${l}: ${t}`)); }
+  $('nextBtn').textContent = idx === qs.length-1 ? 'See my result' : 'Next';
+  $('feedback').style.display = 'block';
+  setTimeout(() => $('feedback').scrollIntoView({behavior:'smooth', block:'start'}), 100);
+}
+$('nextBtn').onclick = () => { idx++; if(idx < qs.length){ ask(); } else finish(); };
+
+function finish(){
+  done = true; live = false;
+  const pct = Math.round(score/qs.length*100), win = score/qs.length >= PASS;
+  store({state:'done', score, pct, win, money: win ? money() : 0});
+  renderResult(score, pct, win);
+}
+function renderResult(s, pct, win){
+  $('rEmoji').textContent = win ? '🏆💰' : '😢';
+  $('rScore').textContent = `Score: ${s}/${qs.length || DATA.qs.length} (${pct}%)`;
+  $('rMoney').textContent = win ? `You won GHC ${s*REWARD} 💵` : 'GHC 0';
+  $('rMoney').style.color = win ? 'var(--ok)' : 'var(--bad)';
+  $('rMsg').textContent = win ? 'Congratulations, Mrs. Martha Owusu!' : 'Below 80% — the money is lost this time.';
+  show('result');
 }
 
-document.addEventListener('click',ev=>{
-  const b=ev.target.closest('.opt');if(!b||b.disabled)return;
-  const j=+b.dataset.q,k=+b.dataset.k;
-  state[cur][j]={k,ok:k===CASES[cur].qs[j].a};
-  paint(j,k);
-  $('score').textContent=scoreTxt();
-  const nq=$('q'+(j+1));
-  if(nq){nq.classList.add('show');setTimeout(()=>nq.scrollIntoView({behavior:'smooth',block:'nearest'}),250);}
-  else{$('pearl').classList.add('show');}
-});
-
-function showEnd(){
-  let r=0,t=0;state.forEach(c=>c.forEach(a=>{t++;if(a&&a.ok)r++;}));
-  $('where').textContent='Done';$('pbar').style.width='100%';$('score').textContent='';
-  $('next').style.display='none';
-  $('stage').innerHTML=`<div class="card"><div class="end">
-    <div class="big">${r} / ${t}</div>
-    <p>Five things to remember for tomorrow:</p>
-    <ul>
-      <li><b>Unstable + positive FAST → laparotomy.</b> Stable → CT.</li>
-      <li><b>Laparotomy indications:</b> instability, generalised peritonitis, evisceration, free air under the diaphragm.</li>
-      <li><b>NOM</b> needs stability, serial exams, CT and blood available.</li>
-      <li><b>Lethal triad</b> (cold, acid, bleeding) → damage control surgery.</li>
-      <li>Children compensate, the elderly hide shock, and blood at the meatus means no catheter.</li>
-    </ul>
-    <button class="voice" onclick="location.reload()">↺ Start again</button>
-  </div></div>`;
-}
-
-function speak(btn){
-  if(!('speechSynthesis' in window)){alert('Voice-over needs Chrome or Edge.');return;}
-  if(speaking){speechSynthesis.cancel();return;}
-  const rows=[...document.querySelectorAll('#rep tr')].map(r=>{const c=[...r.children].map(t=>t.innerText);return `${c[0]}: ${c[1]}, normal ${c[2]}, ${c[3].toLowerCase()}.`;}).join(' ');
-  const rep=$('rep').cloneNode(true);rep.querySelector('table').remove();
-  rep.querySelectorAll('li').forEach(l=>l.textContent=l.textContent+'. ');
-  let t=CASES[cur].title+'. '+rep.innerText.replace('Numbers','Numbers. '+rows).replace(/Findings|Imaging/g,m=>m+'. ');
-  t=t.replace(/(\d)\/(\d)/g,'$1 over $2').replace(/\/min/g,' per minute').replace(/g\/dL/g,'grams per decilitre').replace(/mmol\/L/g,'millimoles per litre').replace(/U\/L/g,'units per litre').replace(/°C/g,' degrees').replace(/−/g,'minus ').replace(/≥/g,'at least ').replace(/</g,'less than ').replace(/~/g,'about ').replace(/\bSBP\b/g,'systolic').replace(/SpO₂/g,'oxygen saturation');
-  const u=new SpeechSynthesisUtterance(t);u.rate=.95;u.lang='en-GB';
-  const v=speechSynthesis.getVoices().find(v=>/^en/i.test(v.lang));if(v)u.voice=v;
-  btn.textContent='⏹ Stop';btn.classList.add('on');speaking=u;
-  u.onend=u.onerror=()=>{btn.textContent='🔊 Listen to report';btn.classList.remove('on');speaking=null;};
-  speechSynthesis.speak(u);
-}
-if('speechSynthesis' in window)speechSynthesis.getVoices();
-
-$('prev').onclick=()=>show(cur-1);
-$('next').onclick=()=>show(cur+1);
-show(0);
+// already attempted? (add ?reset=1 to the address to allow a new attempt)
+(function(){
+  if(location.search.includes('reset=1')){ try{ localStorage.removeItem(KEY); }catch(e){} return; }
+  const s = load(); if(!s) return;
+  if(s.state === 'dq') show('disq');
+  else if(s.state === 'done') renderResult(s.score, s.pct, s.win);
+})();
 </script>
 </body>
 </html>
